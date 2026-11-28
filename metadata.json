@@ -1,0 +1,6 @@
+{
+  "name": "Asesorías UPIICSA",
+  "description": "Sistema de Gestión de Asesorías Académicas UPIICSA para alumnos del IPN con consulta de disponibilidad en tiempo real y reservas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Asesorías UPIICSA</string>
+    <string name="app_full_title">Sistema de Gestión de Asesorías Académicas UPIICSA</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_horarios">Horarios</string>
+    <string name="nav_historial">Historial</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <string name="login_subtitle">Instituto Politécnico Nacional · UPIICSA</string>
+    <string name="login_title">Asesorías Académicas</string>
+    <string name="login_description">Consulta disponibilidad de profesores en tiempo real de lunes a viernes y agenda tus asesorías sin empalmes.</string>
+    <string name="login_institutional_helper">Ingresa con tu boleta (Alumno) o correo @ipn.mx (Profesor).</string>
+    <string name="login_error_invalid_domain">Solo se permiten correos institucionales terminados en @ipn.mx o @alumno.ipn.mx.</string>
+
+    <string name="dashboard_greeting">Hola, %1$s</string>
+    <string name="dashboard_advisories_badge">Asesorías</string>
+    <string name="dashboard_next_advisory_title">Próxima asesoría activa</string>
+    <string name="dashboard_empty_title">Sin asesorías programadas</string>
+    <string name="dashboard_empty_subtitle">Explora los horarios de lunes a viernes y reserva una sesión con tu profesor.</string>
+    <string name="dashboard_schedule_cta">Agendar asesoría</string>
+    <string name="dashboard_professors_section">Asesores académicos disponibles</string>
+
+    <string name="horarios_title">Horarios y Disponibilidad</string>
+    <string name="horarios_select_professor">Selecciona un profesor</string>
+    <string name="horarios_search_placeholder">Buscar por materia o profesor...</string>
+    <string name="horarios_legend_available">Disponible</string>
+    <string name="horarios_legend_occupied">Ocupado</string>
+    <string name="horarios_legend_disabled">Inhabilitado</string>
+    <string name="horarios_topic_label">Motivo o tema de la duda (RN-04)</string>
+    <string name="horarios_topic_placeholder">Ej. Duda sobre balanceo de árboles AVL y rotaciones dobles</string>
+    <string name="horarios_topic_required_error">Debes ingresar el motivo o tema de tu duda (mínimo 5 caracteres).</string>
+    <string name="horarios_confirm_button">Solicitar Asesoría</string>
+    <string name="horarios_error_slot_taken">Horario no disponible, acaba de ser reservado</string>
+
+    <string name="prof_horarios_title">Mi Horario de Asesorías</string>
+    <string name="prof_horarios_subtitle">Sube tus días y horas o toca un bloque para cambiar su estado.</string>
+    <string name="prof_historial_title">Solicitudes Recibidas</string>
+    <string name="prof_historial_empty">Aún no has recibido solicitudes de asesoría de alumnos.</string>
+    <string name="prof_accept_button">Aceptar</string>
+    <string name="prof_reject_button">Rechazar</string>
+
+    <string name="confirmation_title">Solicitud Enviada</string>
+    <string name="confirmation_status_pending">Pendiente de aprobación del profesor</string>
+    <string name="confirmation_back_home">Ir a Inicio</string>
+    <string name="confirmation_view_history">Ver en Historial</string>
+
+    <string name="historial_title">Historial de Asesorías</string>
+    <string name="historial_empty">Aún no tienes solicitudes de asesoría registradas.</string>
+    <string name="historial_cancel_button">Cancelar asesoría</string>
+
+    <string name="perfil_title">Perfil del Alumno</string>
+    <string name="perfil_prof_title">Perfil del Profesor</string>
+    <string name="perfil_save_button">Guardar datos académicos</string>
+    <string name="perfil_sign_out">Cerrar sesión</string>
+
+    <string name="notif_channel_name">Estado de Asesorías UPIICSA</string>
+    <string name="notif_channel_desc">Notificaciones inmediatas cuando un profesor aprueba o rechaza tu solicitud de asesoría.</string>
+</resources>
