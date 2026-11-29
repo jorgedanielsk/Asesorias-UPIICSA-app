@@ -2112,7 +2112,7 @@ class AsesoriasRepository(
                             motivoBloqueo = effectiveReason
                         )
                     )
-                    localStore.updateAction(
+                    localStore?.updateAction(
                         pendingCreate.copy(
                             payloadJson = createHorariosPayloadAdapter.toJson(newPayload),
                             displaySummary = "Publicar horario $dayLabel ($timeRange)",
@@ -2224,7 +2224,7 @@ class AsesoriasRepository(
         val entityKey = idBloque.toString()
         val existing = localStore?.findPendingAction(SyncActionType.UPDATE_HORARIO, entityKey)
         if (existing != null) {
-            localStore.updateAction(
+            localStore?.updateAction(
                 existing.copy(
                     payloadJson = payloadJson,
                     displaySummary = "Editar horario $dayLabel ($timeRange)",
@@ -2393,7 +2393,7 @@ class AsesoriasRepository(
                 }
             }
             if (pendingCreate != null) {
-                localStore.deleteActionById(pendingCreate.id)
+                localStore?.deleteActionById(pendingCreate.id)
             }
             val scopeKey = payload?.scopeKey ?: resolveAdvisoryScopeKey(advisory, sessionProfile)
             val updated = advisory.copy(
@@ -2411,7 +2411,7 @@ class AsesoriasRepository(
                 val cachedSlot = localStore?.getCachedSlotsForProfessor(payload.professorId)
                     ?.firstOrNull { it.id == payload.slotId }
                 if (cachedSlot != null) {
-                    localStore.upsertLocalSlot(
+                    localStore?.upsertLocalSlot(
                         payload.professorId,
                         cachedSlot.copy(
                             status = SlotStatus.DISPONIBLE.wireValue,
@@ -2536,7 +2536,7 @@ class AsesoriasRepository(
             val cachedSlot = localStore?.getCachedSlotsForProfessor(advisory.professorId)
                 ?.firstOrNull { it.id == advisory.slotId }
             if (cachedSlot != null) {
-                localStore.upsertLocalSlot(
+                localStore?.upsertLocalSlot(
                     advisory.professorId,
                     cachedSlot.copy(
                         status = SlotStatus.DISPONIBLE.wireValue,
@@ -2562,7 +2562,7 @@ class AsesoriasRepository(
         val existing = localStore?.findPendingAction(SyncActionType.UPDATE_ADVISORY_STATUS, advisoryId)
         val summary = "Cambiar asesoría ${advisory.subject} a $estadoAsesoria"
         if (existing != null) {
-            localStore.updateAction(
+            localStore?.updateAction(
                 existing.copy(
                     payloadJson = payloadJson,
                     displaySummary = summary,
